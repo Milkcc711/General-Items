@@ -1,0 +1,18 @@
+Approved—proceed with executing the migration plan (with these adjustments: `[none / list any tweaks]`).
+
+## 1. Pre-flight Safety
+- Check `git status`. If there are uncommitted changes, create a backup commit (`git commit -am "backup: pre-refactor rules snapshot"`) before modifying any files.
+
+## 2. Create Extracted Files First
+- Generate the approved `skills/<skill-name>/SKILL.md` files, `references/`, `scripts/`, and Path-Scoped Rules as mapped in the Migration Proposal Table.
+
+## 3. Rewrite & Improve Root `AGENTS.md`
+Refactor `AGENTS.md` into a high-signal root constitution (target <= 150 lines) by applying these improvements:
+- **Prune Migrated SOPs:** Remove step-by-step workflows and long templates already moved into `skills/` or `references/`.
+- **Fill Architectural Gaps:** Check whether `AGENTS.md` is missing essential repo-wide anchors—specifically exact build/test/lint commands, core directory layout, tech stack constraints, or workspace boundaries—and add any missing items concisely.
+- **Replace Vague Advice with Verifiable Rules:** Rewrite subjective phrasing (e.g., "write clean code", "be careful with X") into concrete, testable rules or explicit file/line thresholds.
+- **Lossless Guardrail Audit:** Cross-check the new `AGENTS.md` against every item in the `Critical Guardrails Inventory` from the audit. Ensure all negative constraints, safety gates, and milestone blockers remain intact.
+
+## 4. Post-Refactor Verification
+1. Verify all relative file paths referenced in `AGENTS.md` and `SKILL.md` actually exist on disk.
+2. Report a before-vs-after line count comparison for `AGENTS.md` and summarize what structural gaps were fixed.
