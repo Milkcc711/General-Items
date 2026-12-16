@@ -1,0 +1,19 @@
+Perform a read-only architecture and rules audit on this repository (focus on existing `AGENTS.md`, `CLAUDE.md`, `.cursor/rules/`, `docs/`, prompt notes, and recurring workflow scripts/configs; or narrow to `[optional: specific folder path]`).
+
+## Hard Constraints
+- **Strict Dry-Run:** Do NOT create, modify, move, or delete any files in this turn.
+- **Preserve Edge Cases:** Flag any conflicting, ambiguous, or duplicate rules explicitly—never silently drop existing negative constraints or hard guardrails.
+
+## Classification Criteria
+Deconstruct all discovered rules, SOPs, templates, and checks, and route each item to its optimal layer:
+1. **`AGENTS.md` (Root Constitution):** Evergreen repo-wide rules only (directory layout, build/test commands, global red lines). Target <= 150 lines total.
+2. **`skills/<skill-name>/SKILL.md`:** Task-specific, multi-step SOPs triggered by intent. Consolidate overlapping workflows to prevent trigger collisions.
+3. **`skills/<skill-name>/references/`:** Long templates, glossaries, style guides, or static reference docs loaded on demand.
+4. **`skills/<skill-name>/scripts/`:** Deterministic logic (math, data cleaning, schema/line-count validation) that should be executed via Python/Bash rather than prose prompts.
+5. **`Path-Scoped Rules` / `Hooks`:** Conventions bound to specific file extensions/directories (e.g., `.claude/rules/`), or mandatory 100% deterministic pre/post-execution checks.
+6. **`Archive / Drop`:** Outdated, redundant, or ineffective instructions (e.g., model-routing notes that an active LLM cannot execute itself).
+
+## Required Output Format
+1. **Migration Proposal Table:** Columns: `Source File` | `Rule / Content Summary` | `Target Layer & Path` | `Rationale` | `Conflicts / Notes`.
+2. **Deterministic Extraction Candidates:** Bullet list of prose rules that should be converted into executable `scripts/` or `Hooks`.
+3. **Critical Guardrails Inventory:** Bullet list of high-risk negative constraints / milestone gates from the original files that MUST be preserved intact during refactoring.
