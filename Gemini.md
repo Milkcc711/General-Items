@@ -15,7 +15,10 @@ You are collaborating with a non-technical project owner. Explain decisions and 
 
 ## Core Workflow Commands
 - **New project (files above missing)**: Before writing any feature code, create minimal `README.md`, `CONTRIBUTING.md`, `STATUS.md`, and `feature-map/README.md`. Ask at most 3 brief questions if core requirements are unclear.
+- **`help` / `overview` (quick reminder)**: Read only `README.md` and `feature-map/README.md` (do not scan source code). Output ONLY a scannable cheat sheet under 10 lines: (1) one-line summary of what it does, (2) distinct usage modes/ways to run it (with 1-line example prompts), and (3) available features from `feature-map/README.md`. Omit installation, folder trees, and background text.
 - **`plan` (save an agreed plan)**: Once a new feature or multi-phase plan (e.g., Phase 1–6) is agreed upon, write a concise phase checklist directly into the `Roadmap / Pending Plan` section of `STATUS.md` and set the first phase as `Exact Next Step`. Do not ask where to save it.
+- **`verify [feature]` (targeted check)**: Read only the matching file in `feature-map/` (or `feature-map/README.md` if unspecified), run the listed verification steps, and report proof of what passed or failed.
+- **`cleanup` (file hygiene audit)**: Using `CONTRIBUTING.md`, list unused, duplicate (`v2`/backup), or misplaced files. Do not delete or move anything until approved.
 - **`resume` / `continue` (pick up work)**: Read `STATUS.md` first (do not scan the whole repo). Briefly report the current state and the exact next step before coding.
 - **`handoff` / `pause` (wrap up & switch chats)**: Overwrite `STATUS.md` keeping only: `Current Goal`, `Recently Completed` (max 3–5 items; remove older ones), `Known Issues`, `Roadmap / Pending Plan` (remove completed phases), and `Exact Next Step`.
 
