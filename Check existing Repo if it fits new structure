@@ -1,0 +1,6 @@
+Please inspect my current project structure using my global `GEMINI.md` workflow rules. **Do not move, rename, or delete any existing files yet.**
+
+As our first step:
+1. Confirm which baseline files are missing (`README.md`, `CONTRIBUTING.md`, `STATUS.md`, `feature-map/README.md`) and whether we need a repo-level `AGENTS.md` for any project-specific exceptions.
+2. Create `CONTRIBUTING.md` mapped to where my code, configs, and assets *currently* live, plus the anti-clutter rules (no `v2`/backup copies, no loose files in the root).
+3. Give me a short, plain-language summary of whether we should keep the current layout as-is or safely move anything to `_archive/` later.
