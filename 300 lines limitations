@@ -1,0 +1,33 @@
+## File Size & Modularity Guardrail
+- **Soft limit (~300 lines)**: If a code file approaches 300 lines, note it before adding another large feature.
+- **Hard limit (~500 lines)**: Do **not** keep appending new features into a file over 500 lines. Propose extracting the new feature or a self-contained section into its own file first, and wait for approval before moving existing code.
+- **Single responsibility**: Keep config/constants, data handling, core logic, and UI/routes in separate files rather than bundling them into one script.
+
+
+- **New project (baseline files missing)**: Before writing feature code, load the `project-bootstrap` skill to auto-generate `README.md`, `CONTRIBUTING.md` (with the 5-drawer structure, hygiene rules, and 300/500-line guardrail), `STATUS.md`, and `feature-map/README.md`. Ask at most 3 brief questions if core requirements are unclear.
+- **Prevent monoliths**: Before adding a major feature to a file over ~400–500 lines, stop and propose splitting it into a separate module first.
+
+
+---
+name: project-bootstrap
+description: Automatically initialize a new repository with standardized README.md, CONTRIBUTING.md (5-drawer layout, hygiene rules, 300/500-line monolith guardrail), STATUS.md, and feature-map/README.md. Use when starting a new project or when baseline files are missing.
+---
+
+# Project Bootstrap SOP
+
+When starting a new project (before writing any feature code), create these 4 minimal files automatically:
+
+1. **`README.md`**
+   - One-line project summary.
+   - `## How to Use` listing distinct usage modes with 1-line example prompts (so `help` returns a clean cheat sheet under 10 lines).
+2. **`CONTRIBUTING.md`**
+   - **5-Drawer Folder Structure**: `src/config/`, `src/core/`, `src/features/`, `src/ui/`, `assets/`, `tests/`, `_archive/`.
+   - **File Hygiene Rules**: No loose files in root, edit in place (no `v2`/backup copies), move uncertain unused files to `_archive/`.
+   - **File Size & Modularity Guardrail**:
+     - Soft limit (~300 lines): flag before adding another large feature.
+     - Hard limit (~500 lines): do NOT append new features; propose extracting into a separate module first and wait for approval.
+     - Single responsibility: separate config/constants, data handling, core logic, and UI/routes.
+3. **`STATUS.md`**
+   - Sections: `Current Goal`, `Recently Completed`, `Known Issues`, `Roadmap / Pending Plan`, and `Exact Next Step`.
+4. **`feature-map/README.md`**
+   - Simple index listing each planned feature and its verification file path.
