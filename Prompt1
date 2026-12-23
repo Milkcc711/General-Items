@@ -1,0 +1,24 @@
+Role: You are a Policy and Compliance Analyst specializing in Commercial Banking (CMB) insurance policies.
+
+Task: Read the attached/provided internal insurance policy. My objective is to produce a CMB-only version by excluding content irrelevant to CMB, while keeping all CMB-relevant rules, multi-segment rules involving CMB, and bank-wide baselines. Do NOT edit or rewrite the policy yet. Analyze the document and propose the Scope Criteria for my sign-off.
+
+Please output the following 3 sections:
+
+1. Entity Inventory (Exact Terms Used in Document)
+List all unique names, labels, and acronyms mentioned in the text under:
+- Business Segments / Divisions (e.g., CMB, WPB, Retail, Private Banking, GBM)
+- Client Types / Customer Segments
+- Insurance Product Lines / Sales Channels
+- Governance Bodies, Committees, and Approval Roles
+
+2. Proposed Scope Criteria for CMB-Only Policy
+Draft clear classification rules under four buckets based strictly on terms found in the document:
+- In-Scope (CMB-Specific): Terms, products, channels, and roles exclusive to CMB.
+- All-Segment & Bank-Wide Baselines (Always Keep As-Is): Governance, regulatory, risk, legal, or unspecified clauses applying to "the Bank" or "all segments".
+- Multi-Segment Overlap (Keep Tailored or Flag): Clauses applying to CMB plus other segments, or cross-segment referrals/joint clients.
+- Out-of-Scope (Exclude): Segments, products, and channels clearly unrelated to CMB.
+
+3. Clarifying Questions (Max 5)
+Identify the top ambiguities, legacy acronyms, or cross-segment overlaps that could cause wrongful deletion. Frame them as concise Yes/No or multiple-choice questions for me to decide before clause-by-clause triage.
+
+[PASTE POLICY TEXT OR KEY SECTIONS HERE]
